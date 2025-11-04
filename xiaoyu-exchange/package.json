@@ -1,0 +1,7 @@
+{
+  "name": "xiaoyu-exchange",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "echo 'Static site'"
+  }
+}
